@@ -3,16 +3,120 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>KLIDAN — Beta 0.1.17</title>
+  <meta name="theme-color" content="#030309">
+  <meta name="description" content="KLIDAN — бесплатная Beta-версия для Windows x64 и лицензионные исходники FFmpeg.">
+  <title>KLIDAN</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      background: #030309;
+      color: #fff;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main {
+      min-height: 100vh;
+      min-height: 100svh;
+      display: grid;
+      place-items: center;
+      padding: 16px 0;
+    }
+    .stage {
+      position: relative;
+      width: min(100%, calc((100vh - 32px) * 1.77586));
+      width: min(100%, calc((100svh - 32px) * 1.77586));
+    }
+    .slate {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .downloads {
+      position: absolute;
+      inset: auto 16px 4.5%;
+      display: flex;
+      justify-content: center;
+      align-items: stretch;
+      gap: 16px;
+    }
+    .download {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 4px;
+      min-height: 56px;
+      padding: 12px 24px;
+      border: 1px solid #8260df;
+      border-radius: 7px;
+      color: #fff;
+      background: #0c0917e8;
+      text-align: center;
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 600;
+      line-height: 1.35;
+      transition: background-color 150ms ease, border-color 150ms ease;
+    }
+    .download.primary {
+      background: #5937bb;
+      border-color: #9675f4;
+    }
+    .download:hover {
+      background: #21173c;
+      border-color: #c1a9ff;
+    }
+    .download.primary:hover { background: #704bd5; }
+    .download:focus-visible {
+      outline: 2px solid #fff;
+      outline-offset: 4px;
+    }
+    .download small {
+      font-size: 11px;
+      font-weight: 400;
+      color: #dfd7f6;
+    }
+    @media (max-width: 760px), (max-height: 500px) {
+      .stage { width: min(100%, 920px); }
+      .downloads {
+        position: static;
+        padding: 8px 20px 24px;
+        flex-wrap: wrap;
+      }
+    }
+    @media (max-width: 560px) {
+      .downloads {
+        flex-direction: column;
+        gap: 12px;
+        max-width: 400px;
+        margin: 0 auto;
+      }
+      .download { width: 100%; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .download { transition: none; }
+    }
+  </style>
 </head>
 <body>
   <main>
-    <h1>KLIDAN</h1>
-    <h2>Beta 0.1.17</h2>
-    <p>Предварительная версия для тестирования на Windows x64. Перед установкой прочитайте предупреждение о рисках и примечания к выпуску.</p>
-    <p><a href="https://github.com/Dayzcoub/klidan-site/releases/download/beta-v0.1.17/KLIDAN-0.1.17-Setup.exe">Скачать KLIDAN Beta 0.1.17</a></p>
-    <p><a href="https://github.com/Dayzcoub/klidan-site/releases/tag/beta-v0.1.17">Предупреждение о рисках Beta и примечания к выпуску</a></p>
-    <p>SHA-256 установщика: <code>180dfbb822cb59a2f45333a3766be3d5a7cdadd84c6c4272e6e346084b92d198</code></p>
+    <div class="stage">
+      <img class="slate" src="./default-program-slate.png" alt="KLIDAN">
+      <nav class="downloads" aria-label="Загрузки KLIDAN">
+        <a class="download primary"
+           href="https://github.com/Dayzcoub/klidan-site/releases/download/beta-v0.1.17/KLIDAN-0.1.17-Setup.exe"
+           title="Предварительная версия для тестирования. Перед установкой ознакомьтесь с примечаниями к выпуску.">
+          <span>Скачать Beta-версию</span>
+          <small>0.1.17 · Windows x64 · Beta для тестирования</small>
+        </a>
+        <a class="download"
+           href="https://github.com/Dayzcoub/klidan-site/releases/download/beta-v0.1.17/KLIDAN-FFmpeg-Corresponding-Source-2026-02-28.zip">
+          <span>Скачать лицензионные исходники</span>
+          <small>FFmpeg / FFprobe · Beta 0.1.17</small>
+        </a>
+      </nav>
+    </div>
   </main>
 </body>
 </html>
