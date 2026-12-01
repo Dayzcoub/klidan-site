@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#030309">
-  <meta name="description" content="KLIDAN — бесплатная Beta-версия для Windows x64 и лицензионные исходники FFmpeg.">
-  <title>KLIDAN</title>
+  <meta name="description" content="KLIDAN — бесплатная платформа для интерактивных мероприятий: музыкальные игры, управление звуком, видео и экраном зрителей. Beta для Windows x64.">
+  <title>KLIDAN — игры, звук и видео для мероприятий</title>
   <style>
     :root {
       color-scheme: dark;
@@ -15,7 +15,7 @@
     }
     * { box-sizing: border-box; }
     body { margin: 0; }
-    main {
+    .hero {
       min-height: 100vh;
       min-height: 100svh;
       display: grid;
@@ -94,6 +94,31 @@
       }
       .download { width: 100%; }
     }
+    .about {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: clamp(48px, 8vw, 100px) clamp(20px, 5vw, 64px);
+      border-top: 1px solid #2b2242;
+      line-height: 1.65;
+    }
+    .about h1, .about h2, .about h3 { line-height: 1.2; margin: 0 0 14px; }
+    .about h1 { font-size: clamp(32px, 5vw, 56px); letter-spacing: -.035em; max-width: 850px; }
+    .about h2 { font-size: clamp(24px, 3vw, 34px); letter-spacing: -.02em; }
+    .about h3 { font-size: 19px; }
+    .about p { margin: 0; color: #ccc5de; }
+    .about .lead { font-size: clamp(17px, 2vw, 21px); max-width: 800px; }
+    .eyebrow { display: block; color: #bfa8ff; font-size: 12px; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; margin-bottom: 16px; }
+    .about-group { margin-top: clamp(36px, 6vw, 72px); }
+    .feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 14px; margin-top: 24px; }
+    .feature { border: 1px solid #302644; border-radius: 10px; padding: 24px; background: #0c0a14; }
+    .feature p + p { margin-top: 10px; }
+    .about .roadmap { background: #100c1c; }
+    .about .roadmap-note { margin-top: 16px; font-size: 14px; }
+    .about .cta { border-top: 1px solid #302644; padding-top: 32px; }
+    .about .cta .download { display: inline-flex; margin-top: 20px; }
+    .about .cta a:not(.download) { color: #c1a9ff; }
+    .about .cta .notice { margin-top: 16px; font-size: 13px; }
+    .about-link { flex: 0 1 auto; }
     @media (prefers-reduced-motion: reduce) {
       .download { transition: none; }
     }
@@ -101,6 +126,7 @@
 </head>
 <body>
   <main>
+    <section class="hero" id="downloads" aria-label="Загрузки KLIDAN">
     <div class="stage">
       <img class="slate" src="./default-program-slate.png" alt="KLIDAN">
       <nav class="downloads" aria-label="Загрузки KLIDAN">
@@ -115,8 +141,112 @@
           <span>Скачать лицензионные исходники</span>
           <small>FFmpeg / FFprobe · Beta 0.1.18</small>
         </a>
+        <a class="download about-link" href="#about">
+          <span>О программе</span>
+          <small>Возможности и планы</small>
+        </a>
       </nav>
     </div>
+    </section>
+
+    <section class="about" id="about" aria-labelledby="about-title">
+      <span class="eyebrow">KLIDAN · Платформа для мероприятий</span>
+      <h1 id="about-title">Вы ведёте шоу. KLIDAN объединяет игры, звук и видео.</h1>
+      <p class="lead">KLIDAN — бесплатная программа для ведущих, диджеев, технических специалистов и организаторов мероприятий. Подготовьте музыкальную игру, управляйте фонограммами и микрофоном, переключайте видео и выводите оформление шоу на большой экран из единого рабочего пространства.</p>
+
+      <section class="about-group" aria-labelledby="features-title">
+        <span class="eyebrow">Доступно в Beta</span>
+        <h2 id="features-title">Всё необходимое для интерактивного шоу</h2>
+        <div class="feature-grid">
+          <article class="feature">
+            <h3>«Продолжи песню»</h3>
+            <p>Командная музыкальная игра, в которой зрители становятся участниками. Подготовьте категории и фрагменты песен. KLIDAN останавливает фонограмму в заданной точке, запускает секундомер и ведёт счёт команд. Ведущий управляет ходом игры, а зрители видят её на большом экране.</p>
+          </article>
+          <article class="feature">
+            <h3>Медиатека и аудиоредактор</h3>
+            <p>Собирайте свою коллекцию материалов, работайте с формой звуковой волны и настраивайте точки воспроизведения без изменения оригинальных аудиофайлов. Используйте подготовленные фрагменты повторно в новых играх.</p>
+          </article>
+          <article class="feature">
+            <h3>Видеомикшер A/B</h3>
+            <p>Управляйте двумя видеодеками, подготавливайте следующий материал в предпросмотре и переключайте видео в нужный момент. Используйте видеоролики, изображения и поддерживаемые источники камеры для оформления мероприятия.</p>
+          </article>
+          <article class="feature">
+            <h3>Подготовка видео к эфиру</h3>
+            <p>KLIDAN проверяет совместимость добавленного видео и при необходимости предлагает подготовить его к воспроизведению. Программа подбирает способ обработки автоматически, сохраняет исходник и позволяет повторно использовать подготовленный файл.</p>
+          </article>
+          <article class="feature">
+            <h3>Звук и микрофон ведущего</h3>
+            <p>Настраивайте звуковые устройства, контролируйте уровни и используйте отдельные выходы для эфира и предпрослушивания. Встроенный аудиодвижок и поддержка совместимых VST3-эффектов для микрофона помогают организовать звуковой тракт мероприятия.</p>
+          </article>
+          <article class="feature">
+            <h3>Отдельный экран для зрителей</h3>
+            <p>Управляйте шоу на мониторе оператора, а зрителям показывайте только готовое оформление. Подключите проектор или LED-экран через HDMI либо передавайте видео по сети через NDI на компьютер видеоинженера. Единый Program Output поддерживает формат Full HD 16:9.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="about-group" aria-labelledby="benefits-title">
+        <h2 id="benefits-title">Создан для работы на мероприятиях</h2>
+        <div class="feature-grid">
+          <article class="feature">
+            <h3>Меньше переключений между программами</h3>
+            <p>Игровая механика, медиатека, звук и видео в одном интерфейсе. Больше внимания происходящему на сцене, меньше времени на поиск нужного окна.</p>
+          </article>
+          <article class="feature">
+            <h3>Контроль до выхода в эфир</h3>
+            <p>Предпросмотр позволяет проверить следующий материал, не показывая рабочий интерфейс зрителям. Оператор сам выбирает момент переключения.</p>
+          </article>
+          <article class="feature">
+            <h3>Локальная работа и сохранение игры</h3>
+            <p>Основные функции не зависят от облачного сервиса. Состояние игровой сессии сохраняется, чтобы её можно было восстановить после перезапуска программы.</p>
+          </article>
+          <article class="feature">
+            <h3>Бесплатное ядро</h3>
+            <p>KLIDAN Core развивается как бесплатный набор основных игровых и технических инструментов. Публичная Beta доступна для Windows x64.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="about-group" aria-labelledby="roadmap-title">
+        <span class="eyebrow">В разработке и в планах</span>
+        <h2 id="roadmap-title">Следующий уровень интерактива</h2>
+        <p>KLIDAN развивается в модульную платформу для мероприятий, где игровые и технические инструменты работают вместе.</p>
+        <div class="feature-grid">
+          <article class="feature roadmap">
+            <h3>Рандомайзер и розыгрыши</h3>
+            <p>Выбор номеров, имён и призов без повторов выбранных участников или номеров, история результатов, анимированные 3D-шаблоны и оформление под стиль мероприятия. Среди разрабатываемых концепций — газоразрядные индикаторы, радиошкала, перекидное табло и механический счётчик.</p>
+          </article>
+          <article class="feature roadmap">
+            <h3>Секундомер и обратный отсчёт</h3>
+            <p>Самостоятельные инструменты для конкурсов, выступлений, стартов и пауз с оформлением времени на экране зрителей.</p>
+          </article>
+          <article class="feature roadmap">
+            <h3>Расширение аудио и видеотракта</h3>
+            <p>Дальнейшее развитие обработки голоса, эффектов и маршрутизации, а также новые способы передачи сигнала: NDI Audio и Spout.</p>
+          </article>
+          <article class="feature roadmap">
+            <h3>Больше свободы подготовки</h3>
+            <p>Перенос готовых игр, медиатек и настроек между компьютерами, дополнительные языки интерфейса и проверка готовности оборудования перед мероприятием.</p>
+          </article>
+          <article class="feature roadmap">
+            <h3>Новые игровые модули и интеграции</h3>
+            <p>Дополнительные интерактивные форматы, удалённое управление и интеграция с внешними системами шоу через OSC, MIDI и другие интерфейсы.</p>
+          </article>
+          <article class="feature roadmap">
+            <h3>Развитие для macOS</h3>
+            <p>Подготовка платформенной архитектуры для будущей поддержки macOS. Сейчас публичная версия доступна только для Windows x64.</p>
+          </article>
+        </div>
+        <p class="roadmap-note">Перечисленные будущие возможности не входят в текущую Beta как готовые функции. Состав, сроки и порядок реализации могут измениться по результатам разработки и испытаний.</p>
+      </section>
+
+      <section class="about-group cta" aria-labelledby="try-title">
+        <h2 id="try-title">Попробуйте KLIDAN на своём мероприятии</h2>
+        <p>Подготовьте музыкальную игру, проверьте звук и видео на своём оборудовании и оцените рабочий процесс до выхода на площадку.</p>
+        <a class="download primary" href="#downloads">Перейти к загрузке Beta-версии</a>
+        <p class="notice">Beta предназначена для тестирования. Перед использованием на мероприятии проверьте программу, контент и оборудование. <a href="https://github.com/Dayzcoub/klidan-site/releases">Примечания к выпускам</a>.</p>
+      </section>
+    </section>
   </main>
 </body>
 </html>
