@@ -119,6 +119,19 @@
     .about .cta a:not(.download) { color: #c1a9ff; }
     .about .cta .notice { margin-top: 16px; font-size: 13px; }
     .about-link { flex: 0 1 auto; }
+    /* KLIDAN screenshot gallery */
+    .screenshots { margin-top: 28px; }
+    .screenshots h3 { margin-bottom: 6px; }
+    .screenshots .gallery-intro { margin-bottom: 18px; font-size: 14px; }
+    .screenshot-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+    .screenshot-grid figure { margin: 0; overflow: hidden; border: 1px solid #302644; border-radius: 9px; background: #0c0a14; }
+    .screenshot-grid figure:first-child:nth-last-child(3) { grid-column: 1 / -1; }
+    .screenshot-grid a { display: block; background: #111827; }
+    .screenshot-grid img { display: block; width: 100%; height: auto; }
+    .screenshot-grid a:focus-visible { outline: 2px solid #bfa8ff; outline-offset: -3px; }
+    .screenshot-grid figcaption { padding: 12px 16px 15px; color: #fff; font-size: 15px; }
+    .screenshot-grid figcaption span { display: block; color: #ccc5de; font-size: 13px; margin-top: 3px; }
+    @media (max-width: 680px) { .screenshot-grid { grid-template-columns: 1fr; } }
     @media (prefers-reduced-motion: reduce) {
       .download { transition: none; }
     }
@@ -180,6 +193,30 @@
             <p>Управляйте шоу на мониторе оператора, а зрителям показывайте только готовое оформление. Подключите проектор или LED-экран через HDMI либо передавайте видео по сети через NDI на компьютер видеоинженера. Единый Program Output поддерживает формат Full HD 16:9.</p>
           </article>
         </div>
+        <div class="screenshots" id="core-screenshots">
+          <h3>Интерфейс KLIDAN в работе</h3>
+          <p class="gallery-intro">Реальные скриншоты KLIDAN Beta. Нажмите на изображение, чтобы открыть его в полном размере.</p>
+          <div class="screenshot-grid">
+            <figure>
+              <a href="./assets/screenshots/video-mixer.png" target="_blank" rel="noopener">
+                <img src="./assets/screenshots/video-mixer.png" alt="KLIDAN: Видеомикшер A/B" width="1844" height="1023" loading="lazy" decoding="async">
+              </a>
+              <figcaption>Видеомикшер A/B<span>Две видеодеки, Program Preview, переходы и Quick Media.</span></figcaption>
+            </figure>
+            <figure>
+              <a href="./assets/screenshots/audio-mixer.png" target="_blank" rel="noopener">
+                <img src="./assets/screenshots/audio-mixer.png" alt="KLIDAN: Аудиомикшер" width="1844" height="1023" loading="lazy" decoding="async">
+              </a>
+              <figcaption>Аудиомикшер<span>Каналы Program, Video, Voice и MASTER. Управление уровнями и обработкой микрофона.</span></figcaption>
+            </figure>
+            <figure>
+              <a href="./assets/screenshots/media-library.png" target="_blank" rel="noopener">
+                <img src="./assets/screenshots/media-library.png" alt="KLIDAN: Медиатека" width="1844" height="1023" loading="lazy" decoding="async">
+              </a>
+              <figcaption>Медиатека<span>Импорт аудио, поиск по коллекции и варианты музыкальных фрагментов.</span></figcaption>
+            </figure>
+          </div>
+        </div>
       </section>
 
       <section class="about-group" aria-labelledby="modules-title">
@@ -209,6 +246,36 @@
           </article>
         </div>
         <p class="roadmap-note">Вокальный модуль и управление шоу — примеры возможного развития платформы, а не готовые функции или обязательства по срокам выпуска.</p>
+        <div class="screenshots" id="game-screenshots">
+          <h3>Игровой модуль «Продолжи песню»</h3>
+          <p class="gallery-intro">Реальные скриншоты KLIDAN Beta. Нажмите на изображение, чтобы открыть его в полном размере.</p>
+          <div class="screenshot-grid">
+            <figure>
+              <a href="./assets/screenshots/game-quick-start.png" target="_blank" rel="noopener">
+                <img src="./assets/screenshots/game-quick-start.png" alt="KLIDAN: Быстрый запуск" width="1844" height="1023" loading="lazy" decoding="async">
+              </a>
+              <figcaption>Быстрый запуск<span>Выбор категорий, формата игрового поля и команд.</span></figcaption>
+            </figure>
+            <figure>
+              <a href="./assets/screenshots/game-host-console.png" target="_blank" rel="noopener">
+                <img src="./assets/screenshots/game-host-console.png" alt="KLIDAN: Панель ведущего" width="1844" height="1023" loading="lazy" decoding="async">
+              </a>
+              <figcaption>Панель ведущего<span>Управление командами, категориями и предпросмотром.</span></figcaption>
+            </figure>
+            <figure>
+              <a href="./assets/screenshots/game-song-selection.png" target="_blank" rel="noopener">
+                <img src="./assets/screenshots/game-song-selection.png" alt="KLIDAN: Выбор композиции" width="1844" height="1023" loading="lazy" decoding="async">
+              </a>
+              <figcaption>Выбор композиции<span>Работа с музыкальными вариантами выбранной категории.</span></figcaption>
+            </figure>
+            <figure>
+              <a href="./assets/screenshots/game-playback.png" target="_blank" rel="noopener">
+                <img src="./assets/screenshots/game-playback.png" alt="KLIDAN: Игровой ход" width="1844" height="1023" loading="lazy" decoding="async">
+              </a>
+              <figcaption>Игровой ход<span>Воспроизведение фрагмента и оформление на экране зрителей.</span></figcaption>
+            </figure>
+          </div>
+        </div>
       </section>
 
       <section class="about-group" aria-labelledby="benefits-title">
