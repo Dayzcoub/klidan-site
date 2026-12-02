@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-02",
+  "scope": {
+    "public_beta_version": "0.1.18",
+    "channel": "beta",
+    "note": "Capabilities are qualified against the public release, not development branches. A newer release does not automatically inherit this catalog's qualification."
+  },
+  "canonical_url": "https://klidan.dayzcoub.com/api/v1/product.json",
+  "compatibility": {
+    "supported_platforms": [
+      {
+        "os": "Windows",
+        "architecture": "x64",
+        "versions": [
+          "10",
+          "11"
+        ]
+      }
+    ],
+    "macos": "planned",
+    "linux": "not_announced",
+    "minimum_hardware": null,
+    "notes": "Published minimum hardware specifications are not established here. Test actual audio/video hardware before live use. NDI requires a compatible runtime and network. VST3 support is limited to compatible audio effects in the voice path."
+  },
+  "beta_notice": "This is a test release. Stability and hardware compatibility are not guaranteed. Crashes and data loss are possible. Keep an independent, verified backup. Do not rely on beta as the sole critical tool or sole copy of important content at an event. Review release notes before installing. The installer uses a self-signed certificate without public CA trust."
+}

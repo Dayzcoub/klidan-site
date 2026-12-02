@@ -1,0 +1,26 @@
+# KLIDAN
+
+> A modular desktop multimedia platform for live performance, stage production, events and creative projects. Shared audio, video and media infrastructure supports specialized workspaces. Games are one application, not the platform's sole purpose.
+
+Reviewed 2026-12-02; catalog scope: public Beta 0.1.18. The core is free; the application is closed-source. Distinguish available_beta from development, planned and concept status. No public remote-control API or MCP server.
+
+## Product information
+
+- [Agent overview](https://klidan.dayzcoub.com/ai/): Readable HTML with status labels.
+- [Product overview in Markdown](https://klidan.dayzcoub.com/ai/index.html.md): Complete version-scoped text.
+- [Product catalog](https://klidan.dayzcoub.com/api/v1/product.json): Canonical JSON: all product facts, availability, compatibility and limitations.
+- [Features](https://klidan.dayzcoub.com/api/v1/features.json): Current public beta capabilities and limitations.
+- [Modules](https://klidan.dayzcoub.com/api/v1/modules.json): Specialized workspaces and status.
+- [Compatibility](https://klidan.dayzcoub.com/api/v1/compatibility.json): Operating systems and hardware qualification limits.
+- [Releases](https://klidan.dayzcoub.com/api/v1/releases.json): Version-specific installer metadata and pointers to live release sources.
+- [OpenAPI](https://klidan.dayzcoub.com/api/openapi.json): Read-only static JSON resource descriptions.
+- [Official signed beta update manifest](https://klidan.dayzcoub.com/updates/beta.json): Existing application update feed.
+
+## Official release sources
+
+- [Release notes](https://github.com/Dayzcoub/klidan-site/releases/tag/beta-v0.1.18): Beta warning, installer and third-party notices.
+- [All releases](https://github.com/Dayzcoub/klidan-site/releases): Check for newer releases.
+
+## Optional
+
+- [Human website](https://klidan.dayzcoub.com/#about): Marketing overview and actual screenshots.

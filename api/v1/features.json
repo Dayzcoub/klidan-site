@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-02",
+  "scope": {
+    "public_beta_version": "0.1.18",
+    "channel": "beta",
+    "note": "Capabilities are qualified against the public release, not development branches. A newer release does not automatically inherit this catalog's qualification."
+  },
+  "canonical_url": "https://klidan.dayzcoub.com/api/v1/product.json",
+  "features": [
+    {
+      "id": "audio_engine",
+      "name": "Audio engine and mixer",
+      "status": "available_beta",
+      "description": "Native AudioHost; Program, Video, Voice and MASTER mixing and metering; selected audio devices and Program/Preview routing.",
+      "limitations": [
+        "Actual latency and device compatibility depend on hardware and configuration."
+      ]
+    },
+    {
+      "id": "voice_processing",
+      "name": "Microphone processing and VST3",
+      "status": "available_beta",
+      "description": "Live microphone input, gain, HPF, gate, compressor and compatible VST3 audio effects in the voice path.",
+      "limitations": [
+        "Not a general-purpose DAW or unrestricted VST3 instrument/effect host."
+      ]
+    },
+    {
+      "id": "video_mixer",
+      "name": "A/B video mixer",
+      "status": "available_beta",
+      "description": "Two decks, preview, transitions, Quick Media, supported video files, images and camera sources.",
+      "limitations": []
+    },
+    {
+      "id": "video_preparation",
+      "name": "Video preparation",
+      "status": "available_beta",
+      "description": "Inspect incompatible media and offer preparation before playback; queue, cancel and reuse validated prepared files.",
+      "limitations": [
+        "Source files are preserved. Not a standalone manual video converter."
+      ]
+    },
+    {
+      "id": "media_library",
+      "name": "Audio media library and editor",
+      "status": "available_beta",
+      "description": "Import audio, search tracks, edit playback markers and reusable fragments without modifying original audio.",
+      "limitations": []
+    },
+    {
+      "id": "program_output",
+      "name": "Separate audience display",
+      "status": "available_beta",
+      "description": "Operator interface and separate Full HD 1920 × 1080, 16:9 Program output; direct display/HDMI and NDI High Bandwidth video.",
+      "limitations": [
+        "NDI audio is not released in this beta."
+      ]
+    },
+    {
+      "id": "local_workflow",
+      "name": "Local operation",
+      "status": "available_beta",
+      "description": "Core workflows use local media and equipment; no mandatory cloud service for these workflows.",
+      "limitations": []
+    }
+  ]
+}

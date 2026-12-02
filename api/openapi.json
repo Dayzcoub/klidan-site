@@ -1,0 +1,195 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "KLIDAN public product catalog",
+    "version": "1.0.0",
+    "description": "Static JSON resources, read-only. No application control or authentication."
+  },
+  "servers": [
+    {
+      "url": "https://klidan.dayzcoub.com"
+    }
+  ],
+  "paths": {
+    "/api/v1/product.json": {
+      "get": {
+        "operationId": "getProduct",
+        "summary": "Read product metadata",
+        "responses": {
+          "200": {
+            "description": "Version-scoped static JSON document",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "schema_version",
+                    "reviewed_on",
+                    "scope"
+                  ],
+                  "properties": {
+                    "schema_version": {
+                      "type": "integer"
+                    },
+                    "reviewed_on": {
+                      "type": "string",
+                      "format": "date"
+                    },
+                    "scope": {
+                      "type": "object"
+                    }
+                  },
+                  "additionalProperties": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/features.json": {
+      "get": {
+        "operationId": "getFeatures",
+        "summary": "Read features metadata",
+        "responses": {
+          "200": {
+            "description": "Version-scoped static JSON document",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "schema_version",
+                    "reviewed_on",
+                    "scope"
+                  ],
+                  "properties": {
+                    "schema_version": {
+                      "type": "integer"
+                    },
+                    "reviewed_on": {
+                      "type": "string",
+                      "format": "date"
+                    },
+                    "scope": {
+                      "type": "object"
+                    }
+                  },
+                  "additionalProperties": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/modules.json": {
+      "get": {
+        "operationId": "getModules",
+        "summary": "Read modules metadata",
+        "responses": {
+          "200": {
+            "description": "Version-scoped static JSON document",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "schema_version",
+                    "reviewed_on",
+                    "scope"
+                  ],
+                  "properties": {
+                    "schema_version": {
+                      "type": "integer"
+                    },
+                    "reviewed_on": {
+                      "type": "string",
+                      "format": "date"
+                    },
+                    "scope": {
+                      "type": "object"
+                    }
+                  },
+                  "additionalProperties": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/compatibility.json": {
+      "get": {
+        "operationId": "getCompatibility",
+        "summary": "Read compatibility metadata",
+        "responses": {
+          "200": {
+            "description": "Version-scoped static JSON document",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "schema_version",
+                    "reviewed_on",
+                    "scope"
+                  ],
+                  "properties": {
+                    "schema_version": {
+                      "type": "integer"
+                    },
+                    "reviewed_on": {
+                      "type": "string",
+                      "format": "date"
+                    },
+                    "scope": {
+                      "type": "object"
+                    }
+                  },
+                  "additionalProperties": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/releases.json": {
+      "get": {
+        "operationId": "getReleases",
+        "summary": "Read releases metadata",
+        "responses": {
+          "200": {
+            "description": "Version-scoped static JSON document",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "schema_version",
+                    "reviewed_on",
+                    "scope"
+                  ],
+                  "properties": {
+                    "schema_version": {
+                      "type": "integer"
+                    },
+                    "reviewed_on": {
+                      "type": "string",
+                      "format": "date"
+                    },
+                    "scope": {
+                      "type": "object"
+                    }
+                  },
+                  "additionalProperties": true
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
