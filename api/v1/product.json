@@ -1,0 +1,267 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-02",
+  "name": "KLIDAN",
+  "website": "https://klidan.dayzcoub.com/",
+  "description": "A modular desktop multimedia platform for live performance, stage production, events and creative projects. Shared audio, video and media infrastructure supports specialized workspaces. Games are one application, not the platform's sole purpose.",
+  "description_ru": "Модульная мультимедийная платформа для сцены, выступлений, мероприятий и творческих проектов. Общее ядро звука, видео и медиатеки служит основой специализированных рабочих пространств.",
+  "distribution": {
+    "price": 0,
+    "currency": "USD",
+    "core_free": true,
+    "source_model": "closed_source",
+    "commercial_event_use_allowed": true,
+    "notes": "Free distribution including commercial events; not a claim that all third-party content or codecs are royalty-free. FFmpeg corresponding sources and licensing notices are available with the release."
+  },
+  "scope": {
+    "public_beta_version": "0.1.18",
+    "channel": "beta",
+    "note": "Capabilities are qualified against the public release, not development branches. A newer release does not automatically inherit this catalog's qualification."
+  },
+  "statuses": {
+    "available_beta": "Available in the specified public test release; not a stability guarantee.",
+    "in_development": "Development or qualification in progress; not available as a completed module in the specified public beta.",
+    "planned": "Roadmap item; not available in the specified public beta; no promised release date.",
+    "concept": "Potential product direction; not a delivered feature or committed release."
+  },
+  "compatibility": {
+    "supported_platforms": [
+      {
+        "os": "Windows",
+        "architecture": "x64",
+        "versions": [
+          "10",
+          "11"
+        ]
+      }
+    ],
+    "macos": "planned",
+    "linux": "not_announced",
+    "minimum_hardware": null,
+    "notes": "Published minimum hardware specifications are not established here. Test actual audio/video hardware before live use. NDI requires a compatible runtime and network. VST3 support is limited to compatible audio effects in the voice path."
+  },
+  "features": [
+    {
+      "id": "audio_engine",
+      "name": "Audio engine and mixer",
+      "status": "available_beta",
+      "description": "Native AudioHost; Program, Video, Voice and MASTER mixing and metering; selected audio devices and Program/Preview routing.",
+      "limitations": [
+        "Actual latency and device compatibility depend on hardware and configuration."
+      ]
+    },
+    {
+      "id": "voice_processing",
+      "name": "Microphone processing and VST3",
+      "status": "available_beta",
+      "description": "Live microphone input, gain, HPF, gate, compressor and compatible VST3 audio effects in the voice path.",
+      "limitations": [
+        "Not a general-purpose DAW or unrestricted VST3 instrument/effect host."
+      ]
+    },
+    {
+      "id": "video_mixer",
+      "name": "A/B video mixer",
+      "status": "available_beta",
+      "description": "Two decks, preview, transitions, Quick Media, supported video files, images and camera sources.",
+      "limitations": []
+    },
+    {
+      "id": "video_preparation",
+      "name": "Video preparation",
+      "status": "available_beta",
+      "description": "Inspect incompatible media and offer preparation before playback; queue, cancel and reuse validated prepared files.",
+      "limitations": [
+        "Source files are preserved. Not a standalone manual video converter."
+      ]
+    },
+    {
+      "id": "media_library",
+      "name": "Audio media library and editor",
+      "status": "available_beta",
+      "description": "Import audio, search tracks, edit playback markers and reusable fragments without modifying original audio.",
+      "limitations": []
+    },
+    {
+      "id": "program_output",
+      "name": "Separate audience display",
+      "status": "available_beta",
+      "description": "Operator interface and separate Full HD 1920 × 1080, 16:9 Program output; direct display/HDMI and NDI High Bandwidth video.",
+      "limitations": [
+        "NDI audio is not released in this beta."
+      ]
+    },
+    {
+      "id": "local_workflow",
+      "name": "Local operation",
+      "status": "available_beta",
+      "description": "Core workflows use local media and equipment; no mandatory cloud service for these workflows.",
+      "limitations": []
+    }
+  ],
+  "modules": [
+    {
+      "id": "production_tools",
+      "name": "Audio and video production tools",
+      "category": "production",
+      "status": "available_beta",
+      "description": "Shared audio mixer, microphone processing, media library, video mixer and Program output.",
+      "available_in_public_beta": true
+    },
+    {
+      "id": "continue_song",
+      "name": "Continue the Song / Продолжи песню",
+      "category": "game",
+      "status": "available_beta",
+      "description": "Team music game with categories, prepared fragments, timer, scoring, audience display and session recovery.",
+      "available_in_public_beta": true
+    },
+    {
+      "id": "randomizer",
+      "name": "Randomizer",
+      "category": "utility",
+      "status": "in_development",
+      "description": "Draw numbers, names and prizes, maintain draw results and present animated templates. Not yet a completed public module.",
+      "available_in_public_beta": false
+    },
+    {
+      "id": "stopwatch",
+      "name": "Stopwatch",
+      "category": "utility",
+      "status": "in_development",
+      "description": "Standalone stopwatch with audience presentation; not the existing game's internal timer.",
+      "available_in_public_beta": false
+    },
+    {
+      "id": "countdown",
+      "name": "Countdown",
+      "category": "utility",
+      "status": "planned",
+      "description": "Standalone countdown for events and stage presentation.",
+      "available_in_public_beta": false
+    },
+    {
+      "id": "vocal_workspace",
+      "name": "Vocal workspace",
+      "category": "production",
+      "status": "concept",
+      "description": "A dedicated single-window workflow for microphone settings, effects, backing-track playback and second-screen video.",
+      "available_in_public_beta": false
+    },
+    {
+      "id": "show_control",
+      "name": "Show Control",
+      "category": "production",
+      "status": "concept",
+      "description": "Cue-based sound and video playback, transitions, delays and scripted sequences.",
+      "available_in_public_beta": false
+    }
+  ],
+  "roadmap": [
+    {
+      "id": "ndi_audio",
+      "status": "planned",
+      "description": "NDI audio transport."
+    },
+    {
+      "id": "spout",
+      "status": "planned",
+      "description": "Spout output and later overlay workflows."
+    },
+    {
+      "id": "portable_data",
+      "status": "planned",
+      "description": "Import/export of prepared games, media library and portable settings."
+    },
+    {
+      "id": "media_library_expansion",
+      "status": "in_development",
+      "description": "Further media library architecture and workflows; not part of this public beta."
+    },
+    {
+      "id": "localization",
+      "status": "in_development",
+      "description": "Further localization; do not infer full multilingual support from partial work."
+    },
+    {
+      "id": "macos",
+      "status": "planned",
+      "description": "Future macOS support; no public macOS build."
+    },
+    {
+      "id": "remote_integrations",
+      "status": "planned",
+      "description": "Remote control and external show-system integration, including OSC and MIDI; no released general-purpose control API."
+    },
+    {
+      "id": "public_sdk",
+      "status": "planned",
+      "description": "Possible public module SDK after internal architecture is established; no current public SDK."
+    }
+  ],
+  "beta_notice": "This is a test release. Stability and hardware compatibility are not guaranteed. Crashes and data loss are possible. Keep an independent, verified backup. Do not rely on beta as the sole critical tool or sole copy of important content at an event. Review release notes before installing. The installer uses a self-signed certificate without public CA trust.",
+  "release": {
+    "version": "0.1.18",
+    "channel": "beta",
+    "prerelease": true,
+    "published_at": "2026-11-30T13:07:29Z",
+    "release_notes_url": "https://github.com/Dayzcoub/klidan-site/releases/tag/beta-v0.1.18",
+    "all_releases_url": "https://github.com/Dayzcoub/klidan-site/releases",
+    "github_releases_api": "https://api.github.com/repos/Dayzcoub/klidan-site/releases",
+    "signed_update_manifest_url": "https://klidan.dayzcoub.com/updates/beta.json",
+    "manifest_format": "JSON envelope containing base64 payload and signature; use the application verification mechanism for trusted updates.",
+    "installer": {
+      "url": "https://github.com/Dayzcoub/klidan-site/releases/download/beta-v0.1.18/KLIDAN-0.1.18-Setup.exe",
+      "size_bytes": 87674000,
+      "sha256": "aa534d95826af002e355f4e38124be8df3dfdb90d8cb695439fcd45884cb709e"
+    },
+    "changelog_url": "https://github.com/Dayzcoub/klidan-site/releases/download/beta-v0.1.18/CHANGELOG_RU.md",
+    "ffmpeg_source_url": "https://github.com/Dayzcoub/klidan-site/releases/download/beta-v0.1.18/KLIDAN-FFmpeg-Corresponding-Source-VM-PREP-6E-custom.zip",
+    "stable_release": "not_published_as_of_review",
+    "note": "Version-specific snapshot; for newer releases consult the official signed update feed and release list. Do not bypass installer or update security checks."
+  },
+  "screenshots": [
+    {
+      "id": "video-mixer",
+      "url": "https://klidan.dayzcoub.com/assets/screenshots/video-mixer.png",
+      "type": "actual_beta_screenshot"
+    },
+    {
+      "id": "audio-mixer",
+      "url": "https://klidan.dayzcoub.com/assets/screenshots/audio-mixer.png",
+      "type": "actual_beta_screenshot"
+    },
+    {
+      "id": "media-library",
+      "url": "https://klidan.dayzcoub.com/assets/screenshots/media-library.png",
+      "type": "actual_beta_screenshot"
+    },
+    {
+      "id": "game-quick-start",
+      "url": "https://klidan.dayzcoub.com/assets/screenshots/game-quick-start.png",
+      "type": "actual_beta_screenshot"
+    },
+    {
+      "id": "game-host-console",
+      "url": "https://klidan.dayzcoub.com/assets/screenshots/game-host-console.png",
+      "type": "actual_beta_screenshot"
+    },
+    {
+      "id": "game-song-selection",
+      "url": "https://klidan.dayzcoub.com/assets/screenshots/game-song-selection.png",
+      "type": "actual_beta_screenshot"
+    },
+    {
+      "id": "game-playback",
+      "url": "https://klidan.dayzcoub.com/assets/screenshots/game-playback.png",
+      "type": "actual_beta_screenshot"
+    }
+  ],
+  "agent_interface": {
+    "type": "static_read_only_public_catalog",
+    "live_application_control": false,
+    "mcp_server": false,
+    "public_module_sdk": false,
+    "notes": "Public product information only. No remote control, install or execute endpoints. This catalog is not a guarantee of discoverability or recommendation by any AI service."
+  }
+}

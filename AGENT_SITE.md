@@ -1,0 +1,7 @@
+# KLIDAN agent site maintenance
+
+`api/v1/product.json` is the canonical public capability catalog. Edit it when the public product changes, then run `node scripts/generate-agent-site.mjs` and `node scripts/generate-agent-site.mjs --check` from the repository root. Generated agent HTML, Markdown and JSON projections must be committed together. The human landing page remains hand-authored; review its claims against the catalog and update it in the same PR when necessary.
+
+Release snapshots must match the published GitHub release and signed `updates/beta.json` payload (version, URL, SHA-256, size). Never rewrite or re-sign the application's manifest for the agent site. The app remains responsible for cryptographic signature verification. Check the release notes for changes and beta warnings. Do not mark work on development branches as `available_beta`. Preserve explicit status and scope; do not imply public SDK, MCP, remote control or support for unreleased modules. Use `/api/v1/*.json` actual static paths; no backend routes or API execution are implemented.
+
+Before merging, validate generated files, links, status values, release scope, installer metadata and the landing page links. Confirm deployed URLs return the intended content after Pages publishes. `llms.txt` is an optional discovery convention, not a crawler directive or ranking guarantee. No external API or MCP server is deployed.

@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-02",
+  "scope": {
+    "public_beta_version": "0.1.18",
+    "channel": "beta",
+    "note": "Capabilities are qualified against the public release, not development branches. A newer release does not automatically inherit this catalog's qualification."
+  },
+  "canonical_url": "https://klidan.dayzcoub.com/api/v1/product.json",
+  "statuses": {
+    "available_beta": "Available in the specified public test release; not a stability guarantee.",
+    "in_development": "Development or qualification in progress; not available as a completed module in the specified public beta.",
+    "planned": "Roadmap item; not available in the specified public beta; no promised release date.",
+    "concept": "Potential product direction; not a delivered feature or committed release."
+  },
+  "modules": [
+    {
+      "id": "production_tools",
+      "name": "Audio and video production tools",
+      "category": "production",
+      "status": "available_beta",
+      "description": "Shared audio mixer, microphone processing, media library, video mixer and Program output.",
+      "available_in_public_beta": true
+    },
+    {
+      "id": "continue_song",
+      "name": "Continue the Song / Продолжи песню",
+      "category": "game",
+      "status": "available_beta",
+      "description": "Team music game with categories, prepared fragments, timer, scoring, audience display and session recovery.",
+      "available_in_public_beta": true
+    },
+    {
+      "id": "randomizer",
+      "name": "Randomizer",
+      "category": "utility",
+      "status": "in_development",
+      "description": "Draw numbers, names and prizes, maintain draw results and present animated templates. Not yet a completed public module.",
+      "available_in_public_beta": false
+    },
+    {
+      "id": "stopwatch",
+      "name": "Stopwatch",
+      "category": "utility",
+      "status": "in_development",
+      "description": "Standalone stopwatch with audience presentation; not the existing game's internal timer.",
+      "available_in_public_beta": false
+    },
+    {
+      "id": "countdown",
+      "name": "Countdown",
+      "category": "utility",
+      "status": "planned",
+      "description": "Standalone countdown for events and stage presentation.",
+      "available_in_public_beta": false
+    },
+    {
+      "id": "vocal_workspace",
+      "name": "Vocal workspace",
+      "category": "production",
+      "status": "concept",
+      "description": "A dedicated single-window workflow for microphone settings, effects, backing-track playback and second-screen video.",
+      "available_in_public_beta": false
+    },
+    {
+      "id": "show_control",
+      "name": "Show Control",
+      "category": "production",
+      "status": "concept",
+      "description": "Cue-based sound and video playback, transitions, delays and scripted sequences.",
+      "available_in_public_beta": false
+    }
+  ],
+  "roadmap": [
+    {
+      "id": "ndi_audio",
+      "status": "planned",
+      "description": "NDI audio transport."
+    },
+    {
+      "id": "spout",
+      "status": "planned",
+      "description": "Spout output and later overlay workflows."
+    },
+    {
+      "id": "portable_data",
+      "status": "planned",
+      "description": "Import/export of prepared games, media library and portable settings."
+    },
+    {
+      "id": "media_library_expansion",
+      "status": "in_development",
+      "description": "Further media library architecture and workflows; not part of this public beta."
+    },
+    {
+      "id": "localization",
+      "status": "in_development",
+      "description": "Further localization; do not infer full multilingual support from partial work."
+    },
+    {
+      "id": "macos",
+      "status": "planned",
+      "description": "Future macOS support; no public macOS build."
+    },
+    {
+      "id": "remote_integrations",
+      "status": "planned",
+      "description": "Remote control and external show-system integration, including OSC and MIDI; no released general-purpose control API."
+    },
+    {
+      "id": "public_sdk",
+      "status": "planned",
+      "description": "Possible public module SDK after internal architecture is established; no current public SDK."
+    }
+  ]
+}
