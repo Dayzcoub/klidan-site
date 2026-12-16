@@ -1,31 +1,31 @@
 {
   "schema_version": 1,
-  "reviewed_on": "2026-12-02",
+  "reviewed_on": "2026-12-16",
   "scope": {
-    "public_beta_version": "0.1.18",
+    "public_beta_version": "0.1.19",
     "channel": "beta",
     "note": "Capabilities are qualified against the public release, not development branches. A newer release does not automatically inherit this catalog's qualification."
   },
   "canonical_url": "https://klidan.dayzcoub.com/api/v1/product.json",
   "release": {
-    "version": "0.1.18",
+    "version": "0.1.19",
     "channel": "beta",
     "prerelease": true,
-    "published_at": "2026-11-30T13:07:29Z",
-    "release_notes_url": "https://github.com/Dayzcoub/klidan-site/releases/tag/beta-v0.1.18",
+    "published_at": "2026-12-16T16:12:17Z",
+    "release_notes_url": "https://github.com/Dayzcoub/klidan-site/releases/tag/beta-v0.1.19",
     "all_releases_url": "https://github.com/Dayzcoub/klidan-site/releases",
     "github_releases_api": "https://api.github.com/repos/Dayzcoub/klidan-site/releases",
     "signed_update_manifest_url": "https://klidan.dayzcoub.com/updates/beta.json",
     "manifest_format": "JSON envelope containing base64 payload and signature; use the application verification mechanism for trusted updates.",
     "installer": {
-      "url": "https://github.com/Dayzcoub/klidan-site/releases/download/beta-v0.1.18/KLIDAN-0.1.18-Setup.exe",
-      "size_bytes": 87674000,
-      "sha256": "aa534d95826af002e355f4e38124be8df3dfdb90d8cb695439fcd45884cb709e"
+      "url": "https://github.com/Dayzcoub/klidan-site/releases/download/beta-v0.1.19/KLIDAN-0.1.19-Setup.exe",
+      "size_bytes": 130406224,
+      "sha256": "ec8399acf2166ca3c46ef24b4b2d1b6d8e21ecbb18b7a3f8d10f2684baa6ffb8"
     },
-    "changelog_url": "https://github.com/Dayzcoub/klidan-site/releases/download/beta-v0.1.18/CHANGELOG_RU.md",
-    "ffmpeg_source_url": "https://github.com/Dayzcoub/klidan-site/releases/download/beta-v0.1.18/KLIDAN-FFmpeg-Corresponding-Source-VM-PREP-6E-custom.zip",
+    "changelog_url": "https://github.com/Dayzcoub/klidan-site/releases/download/beta-v0.1.19/CHANGELOG_RU.md",
+    "ffmpeg_source_url": "https://github.com/Dayzcoub/klidan-site/releases/download/beta-v0.1.19/KLIDAN-FFmpeg-Corresponding-Source-VM-PREP-6E-custom.zip",
     "stable_release": "not_published_as_of_review",
-    "note": "Version-specific snapshot; for newer releases consult the official signed update feed and release list. Do not bypass installer or update security checks."
+    "note": "Beelink operator acceptance: 21/21 PASS. Network self-update was NOT TESTED and is not qualified. The installer uses a self-issued signing certificate without public CA trust. For current signed update data consult the official Beta feed; do not bypass installer or update security checks."
   },
   "beta_notice": "This is a test release. Stability and hardware compatibility are not guaranteed. Crashes and data loss are possible. Keep an independent, verified backup. Do not rely on beta as the sole critical tool or sole copy of important content at an event. Review release notes before installing. The installer uses a self-signed certificate without public CA trust."
 }

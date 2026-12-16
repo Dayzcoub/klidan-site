@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_on": "2026-12-02",
+  "reviewed_on": "2026-12-16",
   "name": "KLIDAN",
   "website": "https://klidan.dayzcoub.com/",
   "description": "A modular desktop multimedia platform for live performance, stage production, events and creative projects. Shared audio, video and media infrastructure supports specialized workspaces. Games are one application, not the platform's sole purpose.",
@@ -14,7 +14,7 @@
     "notes": "Free distribution including commercial events; not a claim that all third-party content or codecs are royalty-free. FFmpeg corresponding sources and licensing notices are available with the release."
   },
   "scope": {
-    "public_beta_version": "0.1.18",
+    "public_beta_version": "0.1.19",
     "channel": "beta",
     "note": "Capabilities are qualified against the public release, not development branches. A newer release does not automatically inherit this catalog's qualification."
   },
@@ -83,6 +83,13 @@
       "limitations": []
     },
     {
+      "id": "event_timing_tools",
+      "name": "Event timing tools",
+      "status": "available_beta",
+      "description": "Stopwatch; countdown by duration or to a specified time; digital, circular and analog displays; color themes, configurable animation, sound signals and presets. Integrates with Video Mixer within the current Beta capabilities.",
+      "limitations": []
+    },
+    {
       "id": "program_output",
       "name": "Separate audience display",
       "status": "available_beta",
@@ -120,25 +127,25 @@
       "id": "randomizer",
       "name": "Randomizer",
       "category": "utility",
-      "status": "in_development",
-      "description": "Draw numbers, names and prizes, maintain draw results and present animated templates. Not yet a completed public module.",
-      "available_in_public_beta": false
+      "status": "available_beta",
+      "description": "Platform tool for number, participant and prize draws, with result history, preview and audience output. Numeric, Named and Gifts modes; Numeric has four 3D templates: Nixie, Radio Dial, Split-Flap and Odometer. Flip and Wheel effects are available in supported modes.",
+      "available_in_public_beta": true
     },
     {
       "id": "stopwatch",
       "name": "Stopwatch",
       "category": "utility",
-      "status": "in_development",
-      "description": "Standalone stopwatch with audience presentation; not the existing game's internal timer.",
-      "available_in_public_beta": false
+      "status": "available_beta",
+      "description": "Platform timing tool with digital, circular and analog displays, color themes, configurable animation, sound signals, presets and audience output. Video Mixer integration is limited to current Beta capabilities.",
+      "available_in_public_beta": true
     },
     {
       "id": "countdown",
       "name": "Countdown",
       "category": "utility",
-      "status": "planned",
-      "description": "Standalone countdown for events and stage presentation.",
-      "available_in_public_beta": false
+      "status": "available_beta",
+      "description": "Platform timing tool for countdowns by duration or to a specified time, with digital, circular and analog displays, color themes, configurable animation, sound signals, presets and audience output. Video Mixer integration is limited to current Beta capabilities.",
+      "available_in_public_beta": true
     },
     {
       "id": "vocal_workspace",
@@ -201,60 +208,125 @@
   ],
   "beta_notice": "This is a test release. Stability and hardware compatibility are not guaranteed. Crashes and data loss are possible. Keep an independent, verified backup. Do not rely on beta as the sole critical tool or sole copy of important content at an event. Review release notes before installing. The installer uses a self-signed certificate without public CA trust.",
   "release": {
-    "version": "0.1.18",
+    "version": "0.1.19",
     "channel": "beta",
     "prerelease": true,
-    "published_at": "2026-11-30T13:07:29Z",
-    "release_notes_url": "https://github.com/Dayzcoub/klidan-site/releases/tag/beta-v0.1.18",
+    "published_at": "2026-12-16T16:12:17Z",
+    "release_notes_url": "https://github.com/Dayzcoub/klidan-site/releases/tag/beta-v0.1.19",
     "all_releases_url": "https://github.com/Dayzcoub/klidan-site/releases",
     "github_releases_api": "https://api.github.com/repos/Dayzcoub/klidan-site/releases",
     "signed_update_manifest_url": "https://klidan.dayzcoub.com/updates/beta.json",
     "manifest_format": "JSON envelope containing base64 payload and signature; use the application verification mechanism for trusted updates.",
     "installer": {
-      "url": "https://github.com/Dayzcoub/klidan-site/releases/download/beta-v0.1.18/KLIDAN-0.1.18-Setup.exe",
-      "size_bytes": 87674000,
-      "sha256": "aa534d95826af002e355f4e38124be8df3dfdb90d8cb695439fcd45884cb709e"
+      "url": "https://github.com/Dayzcoub/klidan-site/releases/download/beta-v0.1.19/KLIDAN-0.1.19-Setup.exe",
+      "size_bytes": 130406224,
+      "sha256": "ec8399acf2166ca3c46ef24b4b2d1b6d8e21ecbb18b7a3f8d10f2684baa6ffb8"
     },
-    "changelog_url": "https://github.com/Dayzcoub/klidan-site/releases/download/beta-v0.1.18/CHANGELOG_RU.md",
-    "ffmpeg_source_url": "https://github.com/Dayzcoub/klidan-site/releases/download/beta-v0.1.18/KLIDAN-FFmpeg-Corresponding-Source-VM-PREP-6E-custom.zip",
+    "changelog_url": "https://github.com/Dayzcoub/klidan-site/releases/download/beta-v0.1.19/CHANGELOG_RU.md",
+    "ffmpeg_source_url": "https://github.com/Dayzcoub/klidan-site/releases/download/beta-v0.1.19/KLIDAN-FFmpeg-Corresponding-Source-VM-PREP-6E-custom.zip",
     "stable_release": "not_published_as_of_review",
-    "note": "Version-specific snapshot; for newer releases consult the official signed update feed and release list. Do not bypass installer or update security checks."
+    "note": "Beelink operator acceptance: 21/21 PASS. Network self-update was NOT TESTED and is not qualified. The installer uses a self-issued signing certificate without public CA trust. For current signed update data consult the official Beta feed; do not bypass installer or update security checks."
   },
   "screenshots": [
     {
       "id": "video-mixer",
-      "url": "https://klidan.dayzcoub.com/assets/screenshots/video-mixer.png",
+      "title_ru": "Видеомикшер A/B",
+      "url": "https://klidan.dayzcoub.com/assets/screenshots/video-mixer.webp",
+      "width": 1748,
+      "height": 1023,
+      "sha256": "faf9118f06f1cd5b80fdc851c3718b2fdeaa621c39ab4b57db971d509ab796e9",
+      "size_bytes": 92458,
       "type": "actual_beta_screenshot"
     },
     {
       "id": "audio-mixer",
-      "url": "https://klidan.dayzcoub.com/assets/screenshots/audio-mixer.png",
+      "title_ru": "Аудиомикшер",
+      "url": "https://klidan.dayzcoub.com/assets/screenshots/audio-mixer.webp",
+      "width": 1748,
+      "height": 1023,
+      "sha256": "dd72a827aa31ce1d1daf7f388e4dea2a176a7bb430c13b00a2253f7bd4a84e05",
+      "size_bytes": 33412,
       "type": "actual_beta_screenshot"
     },
     {
       "id": "media-library",
-      "url": "https://klidan.dayzcoub.com/assets/screenshots/media-library.png",
+      "title_ru": "Медиатека",
+      "url": "https://klidan.dayzcoub.com/assets/screenshots/media-library.webp",
+      "width": 1280,
+      "height": 760,
+      "sha256": "c6fd371d33c0294824672003c39808904ddddd7f249689ced9fdbf920bf590ca",
+      "size_bytes": 43756,
       "type": "actual_beta_screenshot"
     },
     {
       "id": "game-quick-start",
-      "url": "https://klidan.dayzcoub.com/assets/screenshots/game-quick-start.png",
+      "title_ru": "Быстрый запуск игры",
+      "url": "https://klidan.dayzcoub.com/assets/screenshots/game-quick-start.webp",
+      "width": 1748,
+      "height": 1023,
+      "sha256": "d97259d193eeb8668b3fc5baa123671176f072656761fb6a1edb14ceff108de9",
+      "size_bytes": 41622,
       "type": "actual_beta_screenshot"
     },
     {
       "id": "game-host-console",
-      "url": "https://klidan.dayzcoub.com/assets/screenshots/game-host-console.png",
+      "title_ru": "Панель ведущего",
+      "url": "https://klidan.dayzcoub.com/assets/screenshots/game-host-console.webp",
+      "width": 1748,
+      "height": 1023,
+      "sha256": "1330bac975958982341d7a970afe03353dc12609bd8c436635fa9bf9a7f232ff",
+      "size_bytes": 77062,
       "type": "actual_beta_screenshot"
     },
     {
       "id": "game-song-selection",
-      "url": "https://klidan.dayzcoub.com/assets/screenshots/game-song-selection.png",
+      "title_ru": "Выбор музыкального варианта",
+      "url": "https://klidan.dayzcoub.com/assets/screenshots/game-song-selection.webp",
+      "width": 1748,
+      "height": 1023,
+      "sha256": "9c9826ee421e397c6ee0460c7749c8aa51a83ee5eda39bdbcb0f628cc06b31e4",
+      "size_bytes": 78252,
       "type": "actual_beta_screenshot"
     },
     {
-      "id": "game-playback",
-      "url": "https://klidan.dayzcoub.com/assets/screenshots/game-playback.png",
+      "id": "randomizer-numeric",
+      "title_ru": "Рандомайзер — числа",
+      "url": "https://klidan.dayzcoub.com/assets/screenshots/randomizer-numeric.webp",
+      "width": 1748,
+      "height": 1023,
+      "sha256": "8372d1ad23b72eea097c56eb932f1f3e01ad0eba0bdaf12c21782de4612f996e",
+      "size_bytes": 68228,
       "type": "actual_beta_screenshot"
+    },
+    {
+      "id": "randomizer-wheel",
+      "title_ru": "Рандомайзер — участники",
+      "url": "https://klidan.dayzcoub.com/assets/screenshots/randomizer-wheel.webp",
+      "width": 1748,
+      "height": 1023,
+      "sha256": "39bb34fdaa859df0dba1837c16f0187b3fd74fec4aa387a358dc236d56d88383",
+      "size_bytes": 59076,
+      "type": "actual_beta_screenshot"
+    },
+    {
+      "id": "timing-countdown",
+      "title_ru": "Таймер — обратный отсчёт",
+      "url": "https://klidan.dayzcoub.com/assets/screenshots/timing-countdown.webp",
+      "width": 1748,
+      "height": 1023,
+      "sha256": "5f0d7b6acb7e49031b619c57d0e030f02705c96be6c93ce2d780e279144df093",
+      "size_bytes": 57330,
+      "type": "actual_beta_screenshot"
+    }
+  ],
+  "demos": [
+    {
+      "id": "studio_dark_playground",
+      "title": "Studio Dark Playground",
+      "url": "https://klidan.dayzcoub.com/studio-dark/",
+      "type": "interactive_design_prototype",
+      "status": "demo_only",
+      "notes": "Interactive UI prototype only. Not a browser version of KLIDAN Beta, a public SDK or API, or evidence that future features are available. All operations are simulated; no user data is sent."
     }
   ],
   "agent_interface": {
