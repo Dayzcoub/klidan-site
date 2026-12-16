@@ -4,7 +4,7 @@ A modular desktop multimedia platform for live performance, stage production, ev
 
 Модульная мультимедийная платформа для сцены, выступлений, мероприятий и творческих проектов. Общее ядро звука, видео и медиатеки служит основой специализированных рабочих пространств.
 
-Reviewed: 2026-12-02. Scope: public Beta 0.1.18.
+Reviewed: 2026-12-16. Scope: public Beta 0.1.19.
 
 ## Distribution
 
@@ -17,6 +17,7 @@ Free distribution including commercial events; not a claim that all third-party 
 - **A/B video mixer** (available_beta): Two decks, preview, transitions, Quick Media, supported video files, images and camera sources.
 - **Video preparation** (available_beta): Inspect incompatible media and offer preparation before playback; queue, cancel and reuse validated prepared files. Limits: Source files are preserved. Not a standalone manual video converter.
 - **Audio media library and editor** (available_beta): Import audio, search tracks, edit playback markers and reusable fragments without modifying original audio.
+- **Event timing tools** (available_beta): Stopwatch; countdown by duration or to a specified time; digital, circular and analog displays; color themes, configurable animation, sound signals and presets. Integrates with Video Mixer within the current Beta capabilities.
 - **Separate audience display** (available_beta): Operator interface and separate Full HD 1920 × 1080, 16:9 Program output; direct display/HDMI and NDI High Bandwidth video. Limits: NDI audio is not released in this beta.
 - **Local operation** (available_beta): Core workflows use local media and equipment; no mandatory cloud service for these workflows.
 
@@ -24,9 +25,9 @@ Free distribution including commercial events; not a claim that all third-party 
 
 - **Audio and video production tools** (production, available_beta): Shared audio mixer, microphone processing, media library, video mixer and Program output.
 - **Continue the Song / Продолжи песню** (game, available_beta): Team music game with categories, prepared fragments, timer, scoring, audience display and session recovery.
-- **Randomizer** (utility, in_development): Draw numbers, names and prizes, maintain draw results and present animated templates. Not yet a completed public module.
-- **Stopwatch** (utility, in_development): Standalone stopwatch with audience presentation; not the existing game's internal timer.
-- **Countdown** (utility, planned): Standalone countdown for events and stage presentation.
+- **Randomizer** (utility, available_beta): Platform tool for number, participant and prize draws, with result history, preview and audience output. Numeric, Named and Gifts modes; Numeric has four 3D templates: Nixie, Radio Dial, Split-Flap and Odometer. Flip and Wheel effects are available in supported modes.
+- **Stopwatch** (utility, available_beta): Platform timing tool with digital, circular and analog displays, color themes, configurable animation, sound signals, presets and audience output. Video Mixer integration is limited to current Beta capabilities.
+- **Countdown** (utility, available_beta): Platform timing tool for countdowns by duration or to a specified time, with digital, circular and analog displays, color themes, configurable animation, sound signals, presets and audience output. Video Mixer integration is limited to current Beta capabilities.
 - **Vocal workspace** (production, concept): A dedicated single-window workflow for microphone settings, effects, backing-track playback and second-screen video.
 - **Show Control** (production, concept): Cue-based sound and video playback, transitions, delays and scripted sequences.
 
@@ -59,21 +60,23 @@ This is a test release. Stability and hardware compatibility are not guaranteed.
 
 ## Release and download
 
-Version-specific snapshot; for newer releases consult the official signed update feed and release list. Do not bypass installer or update security checks.
-- [Release notes](https://github.com/Dayzcoub/klidan-site/releases/tag/beta-v0.1.18): Read before installation.
-- [Installer](https://github.com/Dayzcoub/klidan-site/releases/download/beta-v0.1.18/KLIDAN-0.1.18-Setup.exe): 87674000 bytes; SHA-256 aa534d95826af002e355f4e38124be8df3dfdb90d8cb695439fcd45884cb709e.
-- [FFmpeg sources](https://github.com/Dayzcoub/klidan-site/releases/download/beta-v0.1.18/KLIDAN-FFmpeg-Corresponding-Source-VM-PREP-6E-custom.zip): Corresponding source archive.
+Beelink operator acceptance: 21/21 PASS. Network self-update was NOT TESTED and is not qualified. The installer uses a self-issued signing certificate without public CA trust. For current signed update data consult the official Beta feed; do not bypass installer or update security checks.
+- [Release notes](https://github.com/Dayzcoub/klidan-site/releases/tag/beta-v0.1.19): Read before installation.
+- [Installer](https://github.com/Dayzcoub/klidan-site/releases/download/beta-v0.1.19/KLIDAN-0.1.19-Setup.exe): 130406224 bytes; SHA-256 ec8399acf2166ca3c46ef24b4b2d1b6d8e21ecbb18b7a3f8d10f2684baa6ffb8.
+- [FFmpeg sources](https://github.com/Dayzcoub/klidan-site/releases/download/beta-v0.1.19/KLIDAN-FFmpeg-Corresponding-Source-VM-PREP-6E-custom.zip): Corresponding source archive.
 - [Signed beta manifest](https://klidan.dayzcoub.com/updates/beta.json): JSON envelope containing base64 payload and signature; use the application verification mechanism for trusted updates.
 
 ## Actual screenshots
 
-- [video-mixer](https://klidan.dayzcoub.com/assets/screenshots/video-mixer.png): Actual beta screenshot.
-- [audio-mixer](https://klidan.dayzcoub.com/assets/screenshots/audio-mixer.png): Actual beta screenshot.
-- [media-library](https://klidan.dayzcoub.com/assets/screenshots/media-library.png): Actual beta screenshot.
-- [game-quick-start](https://klidan.dayzcoub.com/assets/screenshots/game-quick-start.png): Actual beta screenshot.
-- [game-host-console](https://klidan.dayzcoub.com/assets/screenshots/game-host-console.png): Actual beta screenshot.
-- [game-song-selection](https://klidan.dayzcoub.com/assets/screenshots/game-song-selection.png): Actual beta screenshot.
-- [game-playback](https://klidan.dayzcoub.com/assets/screenshots/game-playback.png): Actual beta screenshot.
+- [video-mixer](https://klidan.dayzcoub.com/assets/screenshots/video-mixer.webp): Actual beta screenshot.
+- [audio-mixer](https://klidan.dayzcoub.com/assets/screenshots/audio-mixer.webp): Actual beta screenshot.
+- [media-library](https://klidan.dayzcoub.com/assets/screenshots/media-library.webp): Actual beta screenshot.
+- [game-quick-start](https://klidan.dayzcoub.com/assets/screenshots/game-quick-start.webp): Actual beta screenshot.
+- [game-host-console](https://klidan.dayzcoub.com/assets/screenshots/game-host-console.webp): Actual beta screenshot.
+- [game-song-selection](https://klidan.dayzcoub.com/assets/screenshots/game-song-selection.webp): Actual beta screenshot.
+- [randomizer-numeric](https://klidan.dayzcoub.com/assets/screenshots/randomizer-numeric.webp): Actual beta screenshot.
+- [randomizer-wheel](https://klidan.dayzcoub.com/assets/screenshots/randomizer-wheel.webp): Actual beta screenshot.
+- [timing-countdown](https://klidan.dayzcoub.com/assets/screenshots/timing-countdown.webp): Actual beta screenshot.
 
 ## Agent resources
 
@@ -84,5 +87,6 @@ Version-specific snapshot; for newer releases consult the official signed update
 - [Releases](https://klidan.dayzcoub.com/api/v1/releases.json): Version-specific installer metadata and pointers to live release sources.
 - [OpenAPI](https://klidan.dayzcoub.com/api/openapi.json): Read-only static JSON resource descriptions.
 - [Official signed beta update manifest](https://klidan.dayzcoub.com/updates/beta.json): Existing application update feed.
+- [Studio Dark Playground](https://klidan.dayzcoub.com/studio-dark/): Interactive design prototype only; Interactive UI prototype only. Not a browser version of KLIDAN Beta, a public SDK or API, or evidence that future features are available. All operations are simulated; no user data is sent.
 
 Public product information only. No remote control, install or execute endpoints. This catalog is not a guarantee of discoverability or recommendation by any AI service.

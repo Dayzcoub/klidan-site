@@ -1,0 +1,86 @@
+{
+  "version": "0.1.19",
+  "screenshots": [
+    {
+      "id": "video-mixer",
+      "path": "assets/screenshots/video-mixer.webp",
+      "title_ru": "Видеомикшер A/B",
+      "width": 1748,
+      "height": 1023,
+      "sha256": "faf9118f06f1cd5b80fdc851c3718b2fdeaa621c39ab4b57db971d509ab796e9",
+      "size_bytes": 92458
+    },
+    {
+      "id": "game-quick-start",
+      "path": "assets/screenshots/game-quick-start.webp",
+      "title_ru": "Быстрый запуск игры",
+      "width": 1748,
+      "height": 1023,
+      "sha256": "d97259d193eeb8668b3fc5baa123671176f072656761fb6a1edb14ceff108de9",
+      "size_bytes": 41622
+    },
+    {
+      "id": "game-host-console",
+      "path": "assets/screenshots/game-host-console.webp",
+      "title_ru": "Панель ведущего",
+      "width": 1748,
+      "height": 1023,
+      "sha256": "1330bac975958982341d7a970afe03353dc12609bd8c436635fa9bf9a7f232ff",
+      "size_bytes": 77062
+    },
+    {
+      "id": "game-song-selection",
+      "path": "assets/screenshots/game-song-selection.webp",
+      "title_ru": "Выбор музыкального варианта",
+      "width": 1748,
+      "height": 1023,
+      "sha256": "9c9826ee421e397c6ee0460c7749c8aa51a83ee5eda39bdbcb0f628cc06b31e4",
+      "size_bytes": 78252
+    },
+    {
+      "id": "audio-mixer",
+      "path": "assets/screenshots/audio-mixer.webp",
+      "title_ru": "Аудиомикшер",
+      "width": 1748,
+      "height": 1023,
+      "sha256": "dd72a827aa31ce1d1daf7f388e4dea2a176a7bb430c13b00a2253f7bd4a84e05",
+      "size_bytes": 33412
+    },
+    {
+      "id": "media-library",
+      "path": "assets/screenshots/media-library.webp",
+      "title_ru": "Медиатека",
+      "width": 1280,
+      "height": 760,
+      "sha256": "c6fd371d33c0294824672003c39808904ddddd7f249689ced9fdbf920bf590ca",
+      "size_bytes": 43756
+    },
+    {
+      "id": "randomizer-numeric",
+      "path": "assets/screenshots/randomizer-numeric.webp",
+      "title_ru": "Рандомайзер — числа",
+      "width": 1748,
+      "height": 1023,
+      "sha256": "8372d1ad23b72eea097c56eb932f1f3e01ad0eba0bdaf12c21782de4612f996e",
+      "size_bytes": 68228
+    },
+    {
+      "id": "randomizer-wheel",
+      "path": "assets/screenshots/randomizer-wheel.webp",
+      "title_ru": "Рандомайзер — участники",
+      "width": 1748,
+      "height": 1023,
+      "sha256": "39bb34fdaa859df0dba1837c16f0187b3fd74fec4aa387a358dc236d56d88383",
+      "size_bytes": 59076
+    },
+    {
+      "id": "timing-countdown",
+      "path": "assets/screenshots/timing-countdown.webp",
+      "title_ru": "Таймер — обратный отсчёт",
+      "width": 1748,
+      "height": 1023,
+      "sha256": "5f0d7b6acb7e49031b619c57d0e030f02705c96be6c93ce2d780e279144df093",
+      "size_bytes": 57330
+    }
+  ]
+}

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "reviewed_on": "2026-12-02",
+  "reviewed_on": "2026-12-16",
   "scope": {
-    "public_beta_version": "0.1.18",
+    "public_beta_version": "0.1.19",
     "channel": "beta",
     "note": "Capabilities are qualified against the public release, not development branches. A newer release does not automatically inherit this catalog's qualification."
   },
@@ -34,25 +34,25 @@
       "id": "randomizer",
       "name": "Randomizer",
       "category": "utility",
-      "status": "in_development",
-      "description": "Draw numbers, names and prizes, maintain draw results and present animated templates. Not yet a completed public module.",
-      "available_in_public_beta": false
+      "status": "available_beta",
+      "description": "Platform tool for number, participant and prize draws, with result history, preview and audience output. Numeric, Named and Gifts modes; Numeric has four 3D templates: Nixie, Radio Dial, Split-Flap and Odometer. Flip and Wheel effects are available in supported modes.",
+      "available_in_public_beta": true
     },
     {
       "id": "stopwatch",
       "name": "Stopwatch",
       "category": "utility",
-      "status": "in_development",
-      "description": "Standalone stopwatch with audience presentation; not the existing game's internal timer.",
-      "available_in_public_beta": false
+      "status": "available_beta",
+      "description": "Platform timing tool with digital, circular and analog displays, color themes, configurable animation, sound signals, presets and audience output. Video Mixer integration is limited to current Beta capabilities.",
+      "available_in_public_beta": true
     },
     {
       "id": "countdown",
       "name": "Countdown",
       "category": "utility",
-      "status": "planned",
-      "description": "Standalone countdown for events and stage presentation.",
-      "available_in_public_beta": false
+      "status": "available_beta",
+      "description": "Platform timing tool for countdowns by duration or to a specified time, with digital, circular and analog displays, color themes, configurable animation, sound signals, presets and audience output. Video Mixer integration is limited to current Beta capabilities.",
+      "available_in_public_beta": true
     },
     {
       "id": "vocal_workspace",

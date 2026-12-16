@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "reviewed_on": "2026-12-02",
+  "reviewed_on": "2026-12-16",
   "scope": {
-    "public_beta_version": "0.1.18",
+    "public_beta_version": "0.1.19",
     "channel": "beta",
     "note": "Capabilities are qualified against the public release, not development branches. A newer release does not automatically inherit this catalog's qualification."
   },

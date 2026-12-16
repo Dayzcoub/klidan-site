@@ -2,7 +2,7 @@
 
 > A modular desktop multimedia platform for live performance, stage production, events and creative projects. Shared audio, video and media infrastructure supports specialized workspaces. Games are one application, not the platform's sole purpose.
 
-Reviewed 2026-12-02; catalog scope: public Beta 0.1.18. The core is free; the application is closed-source. Distinguish available_beta from development, planned and concept status. No public remote-control API or MCP server.
+Reviewed 2026-12-16; catalog scope: public Beta 0.1.19. The core is free; the application is closed-source. Distinguish available_beta from development, planned and concept status. No public remote-control API or MCP server.
 
 ## Product information
 
@@ -15,10 +15,15 @@ Reviewed 2026-12-02; catalog scope: public Beta 0.1.18. The core is free; the ap
 - [Releases](https://klidan.dayzcoub.com/api/v1/releases.json): Version-specific installer metadata and pointers to live release sources.
 - [OpenAPI](https://klidan.dayzcoub.com/api/openapi.json): Read-only static JSON resource descriptions.
 - [Official signed beta update manifest](https://klidan.dayzcoub.com/updates/beta.json): Existing application update feed.
+- [Studio Dark Playground](https://klidan.dayzcoub.com/studio-dark/): Interactive design prototype only; Interactive UI prototype only. Not a browser version of KLIDAN Beta, a public SDK or API, or evidence that future features are available. All operations are simulated; no user data is sent.
+
+## Interactive design prototypes
+
+- [Studio Dark Playground](https://klidan.dayzcoub.com/studio-dark/): Interactive UI prototype only. Not a browser version of KLIDAN Beta, a public SDK or API, or evidence that future features are available. All operations are simulated; no user data is sent.
 
 ## Official release sources
 
-- [Release notes](https://github.com/Dayzcoub/klidan-site/releases/tag/beta-v0.1.18): Beta warning, installer and third-party notices.
+- [Release notes](https://github.com/Dayzcoub/klidan-site/releases/tag/beta-v0.1.19): Beta warning, installer and third-party notices.
 - [All releases](https://github.com/Dayzcoub/klidan-site/releases): Check for newer releases.
 
 ## Optional
